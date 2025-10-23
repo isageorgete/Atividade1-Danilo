@@ -1,8 +1,8 @@
-const TemplateExpression = () => {
-  const nome = "Miriam";
+ const TemplateExpression = () => {
+  const nome = "Isadora";
   const data = {
-    age: 19,
-    job: "Estudante",
+    age: 20,
+    job: "Estudante de programação",
 
   };
     return (
